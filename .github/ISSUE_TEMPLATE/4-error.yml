@@ -1,0 +1,48 @@
+name: 🐞 Reportar otro error
+description: Algo de la aplicación no funciona como debería.
+title: "[Error] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. Si el problema es con un pincel concreto, con la búsqueda o con la instalación, hay formularios propios para eso y te piden justo lo que hace falta.
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó?
+      description: Cuenta qué viste y qué esperabas que pasara.
+      placeholder: Al exportar varios pinceles a la vez no se guardó nada.
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: ¿Qué estabas haciendo?
+      description: Los pasos para que vuelva a pasar, si los sabes.
+      placeholder: |
+        1. Seleccioné tres pinceles arrastrando
+        2. Clic derecho y Exportar
+        3. Elegí Un solo paquete
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Biblioteca de pinceles
+      description: La ves en Ajustes, en el apartado Acerca de.
+      placeholder: 0.11.0
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: textarea
+    id: captura
+    attributes:
+      label: Captura de pantalla
+      description: Si puedes, arrastra aquí una captura de lo que viste. Si salió un mensaje con "Copiar detalles", pégalo también.

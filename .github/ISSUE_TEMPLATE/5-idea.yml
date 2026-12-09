@@ -1,0 +1,30 @@
+name: 💡 Proponer una idea
+description: Algo que te gustaría que Biblioteca de pinceles hiciera.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Qué te gustaría?
+      description: Cuéntalo con tus palabras.
+    validations:
+      required: true
+  - type: textarea
+    id: para-que
+    attributes:
+      label: ¿Para qué te serviría?
+      description: Un ejemplo de cuándo lo usarías mientras dibujas o animas.
+  - type: dropdown
+    id: programa
+    attributes:
+      label: ¿Con qué programa de dibujo trabajas?
+      multiple: true
+      options:
+        - Clip Studio Paint
+        - Procreate
+        - Photoshop
+        - Krita
+        - Paint Tool SAI
+        - Storyboard Pro
+        - Otro

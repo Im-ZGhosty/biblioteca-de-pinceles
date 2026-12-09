@@ -1,0 +1,60 @@
+name: 💿 Problema al instalar o actualizar
+description: El instalador se queda en blanco, da un error o la actualización no termina.
+title: "[Instalación] "
+labels: ["instalacion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. El instalador anota todo lo que hace en un archivo, y con él se ve en qué paso se paró.
+  - type: dropdown
+    id: cuando
+    attributes:
+      label: ¿Cuándo pasó?
+      options:
+        - Al instalar por primera vez
+        - Al actualizar desde el aviso de la aplicación
+        - Al actualizar con un instalador descargado
+        - Al desinstalar
+    validations:
+      required: true
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó?
+      description: Cuenta qué viste. Por ejemplo, si la ventana se quedó en blanco, salió un mensaje o no pasó nada.
+    validations:
+      required: true
+  - type: textarea
+    id: registro
+    attributes:
+      label: Registro del instalador (instalador.log)
+      description: |
+        1. Pulsa **Windows + R**
+        2. Escribe `%TEMP%\BibliotecaPinceles-Setup` y pulsa **Enter**
+        3. Arrastra aquí el archivo **instalador.log**
+        Puede llevar carpetas de tu PC, así que si quieres revísalo antes de subirlo.
+      placeholder: Arrastra aquí instalador.log
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión que intentabas instalar
+      placeholder: 0.11.0
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: textarea
+    id: captura
+    attributes:
+      label: Captura de pantalla
+      description: Si puedes, arrastra aquí una captura de lo que viste.

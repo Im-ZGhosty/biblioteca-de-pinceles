@@ -1,0 +1,65 @@
+name: 🖌️ Un pincel no se importa o se ve distinto
+description: El pincel no entra en la biblioteca, sale sin muestra o su muestra no se parece a cómo pinta de verdad.
+title: "[Pincel] "
+labels: ["pincel"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. Con el archivo del pincel y una captura de cómo pinta en tu programa es muy fácil ver qué falla y hacer que la muestra se parezca más.
+  - type: dropdown
+    id: programa
+    attributes:
+      label: ¿De qué programa es el pincel?
+      options:
+        - Clip Studio Paint
+        - Procreate
+        - Photoshop
+        - Krita
+        - Paint Tool SAI
+        - Storyboard Pro
+        - Otro
+    validations:
+      required: true
+  - type: dropdown
+    id: problema
+    attributes:
+      label: ¿Qué pasa?
+      options:
+        - No se importa o sale un aviso
+        - Se importa, pero la muestra no se parece a cómo pinta
+        - Se importa, pero la muestra sale en blanco o casi invisible
+        - Sale con un nombre raro o equivocado
+        - Otra cosa
+    validations:
+      required: true
+  - type: textarea
+    id: archivo
+    attributes:
+      label: Archivo del pincel
+      description: |
+        Arrastra aquí el archivo (`.sut`, `.sutg`, `.brushset`, `.brush`, `.abr`, `.bundle`, `.kpp`…). Si GitHub no lo acepta, comprímelo antes en un `.zip`.
+        Sube solo pinceles que puedas compartir. Si es un pincel de pago, cuéntalo y lo vemos de otra forma.
+      placeholder: Arrastra aquí el archivo o el .zip
+    validations:
+      required: true
+  - type: textarea
+    id: como-pinta
+    attributes:
+      label: Cómo pinta de verdad
+      description: Haz un trazo con el pincel en tu programa de dibujo y arrastra aquí la captura. Es lo que más ayuda para mejorar la muestra.
+      placeholder: Arrastra aquí la captura del trazo
+  - type: textarea
+    id: como-sale
+    attributes:
+      label: Cómo sale en Biblioteca de pinceles
+      description: Una captura de la tarjeta o de la ficha del pincel en la aplicación.
+      placeholder: Arrastra aquí la captura
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Biblioteca de pinceles
+      description: La ves en Ajustes, en el apartado Acerca de.
+      placeholder: 0.11.0
+    validations:
+      required: true

@@ -126,6 +126,15 @@ Cuando salga una versión nueva el programa te avisará con un puntito en Ajuste
 - Una computadora con Windows 10 u 11.
 - Nada más. No hace falta tener instalado ningún programa de dibujo para ordenar tus pinceles.
 
+## ¿Algo no funciona o tienes una idea?
+
+Cuéntalo en **[la sección de reportes](https://github.com/Im-ZGhosty/biblioteca-de-pinceles/issues/new/choose)**. Hay un formulario para cada caso y te va guiando con lo que hace falta.
+
+- **Un pincel no se importa o se ve distinto.** Si puedes, sube el archivo del pincel y una captura de cómo pinta en tu programa. Así la muestra se puede ajustar para que se parezca más.
+- **Buscar en este PC no encuentra tus pinceles.** Solo hace falta pegar el informe de la búsqueda.
+- **Problema al instalar o actualizar.** Se adjunta el registro que guarda el instalador.
+- **Otro error** o **una idea** para mejorar el programa.
+
 ## Tu privacidad
 
 Tus pinceles, tus imágenes y tu biblioteca se guardan solo en tu computadora. El programa únicamente se conecta a internet para ver si hay una versión nueva, y puedes desactivarlo en Ajustes. No hay cuentas ni se recoge ningún dato.

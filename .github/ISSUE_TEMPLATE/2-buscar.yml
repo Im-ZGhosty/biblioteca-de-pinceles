@@ -1,0 +1,55 @@
+name: 🔍 Buscar en este PC no encuentra mis pinceles
+description: La búsqueda automática no encuentra los pinceles que tienes instalados o guardados.
+title: "[Búsqueda] "
+labels: ["busqueda"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. Cada programa guarda sus pinceles en una carpeta distinta y a veces cambia entre versiones. Con el informe de la búsqueda se ve enseguida qué carpeta falta.
+  - type: dropdown
+    id: programa
+    attributes:
+      label: ¿De qué programa son los pinceles que no aparecen?
+      multiple: true
+      options:
+        - Clip Studio Paint
+        - Procreate
+        - Photoshop
+        - Krita
+        - Paint Tool SAI
+        - Storyboard Pro
+        - Otro
+    validations:
+      required: true
+  - type: input
+    id: version-programa
+    attributes:
+      label: Versión de ese programa
+      description: Por ejemplo Clip Studio Paint 3.0 o Photoshop 2025. Si no la sabes, déjalo vacío.
+  - type: input
+    id: carpeta
+    attributes:
+      label: ¿Dónde están tus pinceles?
+      description: Si sabes en qué carpeta los tienes, escríbela. Puedes cambiar tu nombre de usuario por "usuario".
+      placeholder: C:\Users\usuario\AppData\Roaming\...
+  - type: textarea
+    id: informe
+    attributes:
+      label: Informe de la búsqueda
+      description: |
+        1. En la aplicación pulsa **Importar** y luego **Buscar en este PC**
+        2. Cuando termine, abre **Carpetas revisadas** y pulsa **Copiar informe**
+        3. Pégalo aquí
+        El informe lleva las carpetas que se revisaron, así que si quieres revísalo antes de enviarlo.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Biblioteca de pinceles
+      description: La ves en Ajustes, en el apartado Acerca de.
+      placeholder: 0.11.0
+    validations:
+      required: true
