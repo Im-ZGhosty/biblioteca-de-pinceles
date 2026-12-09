@@ -95,8 +95,13 @@ Duro, suave, acuarela, salpicado, sellos y mucho más, cada uno con su propia mu
 ## Descargar e instalar
 
 1. Entra en **[la página de descargas](https://github.com/Im-ZGhosty/biblioteca-de-pinceles/releases/latest)** y baja el instalador.
-2. Al abrirlo, Windows puede mostrar el aviso "Windows protegió su PC". Es normal en programas pequeños como este. Pulsa "Más información" y después "Ejecutar de todas formas".
-3. Sigue los pasos. No hace falta ser administrador del equipo.
+2. Antes de abrirlo, haz clic derecho sobre él, elige **Propiedades**, marca **Desbloquear** y pulsa **Aceptar**.
+3. Ábrelo y sigue los pasos. No hace falta ser administrador del equipo.
+
+> [!NOTE]
+> El paso 2 evita el aviso "Windows protegió tu PC", que aparece porque el programa todavía no tiene firma digital. Si el aviso ya te salió, pulsa "Más información" y después "Ejecutar de todas formas".
+
+<div align="center"><img src="docs/desbloquear.gif" width="640" alt="Cómo desbloquear el instalador desde Propiedades"></div>
 
 Cuando salga una versión nueva el programa te avisará con un puntito en Ajustes. Al actualizar no pierdes nada de tu biblioteca.
 
