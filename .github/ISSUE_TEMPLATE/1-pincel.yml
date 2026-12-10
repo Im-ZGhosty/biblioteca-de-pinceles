@@ -7,6 +7,8 @@ body:
     attributes:
       value: |
         Gracias por avisar. Con el archivo del pincel y una captura de cómo pinta en tu programa es muy fácil ver qué falla y hacer que la muestra se parezca más.
+
+        Si llegas desde el botón **Reportar un problema** de la aplicación, casi todo viene ya escrito. Solo te falta arrastrar los archivos de la carpeta que te enseñó **Preparar archivos**.
   - type: dropdown
     id: programa
     attributes:
@@ -27,39 +29,51 @@ body:
       label: ¿Qué pasa?
       options:
         - No se importa o sale un aviso
-        - Se importa, pero la muestra no se parece a cómo pinta
-        - Se importa, pero la muestra sale en blanco o casi invisible
-        - Sale con un nombre raro o equivocado
+        - La muestra no se parece a cómo pinta
+        - La muestra sale en blanco o casi invisible
+        - El nombre o la categoría salen mal
+        - En el lienzo de prueba pinta distinto
         - Otra cosa
     validations:
       required: true
   - type: textarea
+    id: detalle
+    attributes:
+      label: Cuéntanos un poco más
+      description: Qué viste y qué esperabas ver. Por ejemplo, si en tu programa el trazo sale más grueso o más suave.
+      placeholder: En mi programa este pincel hace un trazo grueso y aquí sale fino.
+  - type: textarea
     id: archivo
     attributes:
-      label: Archivo del pincel
+      label: Archivos del reporte
       description: |
-        Arrastra aquí el archivo (`.sut`, `.sutg`, `.brushset`, `.brush`, `.abr`, `.bundle`, `.kpp`…). Si GitHub no lo acepta, comprímelo antes en un `.zip`.
+        Si usaste **Preparar archivos** en la aplicación, arrastra aquí lo que hay en la carpeta que se abrió. Suele ser `muestra.png`, la imagen `como-deberia-verse` y, si lo marcaste, el archivo del pincel.
+        Si no, arrastra el archivo del pincel (`.sut`, `.sutg`, `.brushset`, `.brush`, `.abr`, `.bundle`, `.kpp`…). Si GitHub no lo acepta, comprímelo antes en un `.zip`.
         Sube solo pinceles que puedas compartir. Si es un pincel de pago, cuéntalo y lo vemos de otra forma.
-      placeholder: Arrastra aquí el archivo o el .zip
-    validations:
-      required: true
+      placeholder: Arrastra aquí los archivos
   - type: textarea
     id: como-pinta
     attributes:
       label: Cómo pinta de verdad
-      description: Haz un trazo con el pincel en tu programa de dibujo y arrastra aquí la captura. Es lo que más ayuda para mejorar la muestra.
+      description: Haz un trazo con el pincel en tu programa de dibujo y arrastra aquí la captura. Es lo que más ayuda para mejorar la muestra. Si ya subiste `como-deberia-verse`, puedes dejarlo vacío.
       placeholder: Arrastra aquí la captura del trazo
   - type: textarea
     id: como-sale
     attributes:
       label: Cómo sale en Biblioteca de pinceles
-      description: Una captura de la tarjeta o de la ficha del pincel en la aplicación.
+      description: Una captura de la tarjeta o de la ficha del pincel en la aplicación. Si ya subiste `muestra.png`, puedes dejarlo vacío.
       placeholder: Arrastra aquí la captura
+  - type: textarea
+    id: datos
+    attributes:
+      label: Datos que leyó la aplicación
+      description: Se rellena solo desde la aplicación. No lleva rutas ni tu nombre de usuario. Si lo escribes a mano, déjalo vacío.
+      render: text
   - type: input
     id: version
     attributes:
       label: Versión de Biblioteca de pinceles
       description: La ves en Ajustes, en el apartado Acerca de.
-      placeholder: 0.11.0
+      placeholder: 0.13.0
     validations:
       required: true

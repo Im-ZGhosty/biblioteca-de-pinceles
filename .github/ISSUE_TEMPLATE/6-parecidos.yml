@@ -1,0 +1,47 @@
+name: 🧩 Pinceles mal emparejados
+description: La búsqueda de parecidos junta dos pinceles que no se parecen, o no encuentra uno que sí se parece.
+title: "[Parecidos] "
+labels: ["parecidos"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. Con tus avisos la búsqueda de parecidos acierta cada vez más.
+
+        Si llegas desde el botón **No se parecen** de la aplicación, el reporte viene ya escrito y no lleva nombres de pinceles salvo que tú lo hayas marcado.
+  - type: textarea
+    id: reporte
+    attributes:
+      label: Reporte de la aplicación
+      description: Se rellena solo desde la aplicación. Si vienes por tu cuenta, cuenta qué dos pinceles se juntaron y de qué programa son.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: motivos
+    attributes:
+      label: ¿Por qué no se parecen?
+      description: Por ejemplo, que la punta es distinta o que uno tiene textura y el otro no.
+      placeholder: La punta es distinta
+  - type: textarea
+    id: comentario
+    attributes:
+      label: Algo más
+      description: Para qué usas cada uno, o cualquier cosa que ayude a entender la diferencia.
+      placeholder: Uno es para entintar y el otro para rellenar.
+  - type: textarea
+    id: archivo
+    attributes:
+      label: Pinceles (opcional)
+      description: |
+        Si quieres, arrastra aquí los dos pinceles o una captura de sus trazos.
+        Sube solo pinceles que puedas compartir. Si son de un pack de pago, mejor no los subas.
+      placeholder: Arrastra aquí los archivos
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Biblioteca de pinceles
+      description: La ves en Ajustes, en el apartado Acerca de.
+      placeholder: 0.13.0
+    validations:
+      required: true
